@@ -5,6 +5,7 @@ const path = require('path');
 app.use(express.static(path.join(__dirname, 'views/planetas')));
 //set EJS as templating engine
 app.set('view engine','ejs');
+
 app.get('/',(req,res) => {//reprecenta la ruta
     res.render('planetas/planetas');
 
